@@ -1,6 +1,4 @@
-# Setup server
-
-Install:
+## Install:
 
   1. git (to pull updates from github)
   2. rsync (to deploy)
