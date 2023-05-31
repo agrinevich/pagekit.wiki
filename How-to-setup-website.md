@@ -8,8 +8,11 @@
 * ssh login as user 'website'
 * git clone repo to user home dir
 * 'cd pagekit' and 'prove -l' to check dependencies
-* setup /var/www/website.com/launcher.conf (copy from /home/website/pagekit)
-* setup /var/www/website.com/main.conf (copy from /home/website/pagekit)
+* copy files from '/home/website/pagekit' to '/var/www/website.com'
+* setup /home/website/pagekit/rsync.exclude
+* setup /var/www/website.com/launcher.conf
+* setup /var/www/website.com/main.conf
+
 * run './bin/launcher.pl --command=rsync'
 * copy templates from /home/website/spot/tpl to /var/www/website.com/tpl
 * run './bin/launcher.pl --command=init'
