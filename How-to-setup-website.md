@@ -12,9 +12,6 @@
 * setup /home/website/pagekit/rsync.exclude
 * setup /var/www/website.com/launcher.conf
 * setup /var/www/website.com/main.conf
-
-* run './bin/launcher.pl --command=rsync'
-* copy templates from /home/website/spot/tpl to /var/www/website.com/tpl
 * run './bin/launcher.pl --command=init'
 * create dirs 'log', 'tmp', 'html'
 * run './bin/launcher.pl --command=start'
