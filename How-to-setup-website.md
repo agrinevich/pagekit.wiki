@@ -1,4 +1,4 @@
-* add system user 'website' (if domain is 'website.com')
+* adduser website (if domain is 'website.com')
 * mkdir /var/www/website.com
 * chown -R website:website /var/www/website.com/
 * chmod -R 755 /var/www/website.com
