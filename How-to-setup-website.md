@@ -13,8 +13,8 @@
 * setup /var/www/website.com/launcher.conf
 * setup /var/www/website.com/main.conf
 * run './bin/launcher.pl --command=init'
-* create dirs 'log', 'tmp', 'html'
 * run './bin/launcher.pl --command=start'
+* in browser go website.com/admin/ and add/setup all pages (optional step)
 * update domain A-records to server IP (and wait until its in effect)
 * certbot --nginx (read https://www.itzgeek.com/how-tos/linux/debian/how-to-install-lets-encrypt-ssl-certificate-for-nginx-on-debian-11.html )
 * update /var/www/website.com/main.conf (https in site host)
