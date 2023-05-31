@@ -4,9 +4,10 @@
 * chmod -R 755 /var/www/website.com
 * setup /etc/nginx/conf.d/website.com.conf (example in repo)
 * restart nginx
-* create dir /home/website/spot
-* git clone repo to this dir
-* 'cd spot' and 'prove -l' to check dependencies
+* disconnect root user session
+* ssh login as user 'website'
+* git clone repo to user home dir
+* 'cd pagekit' and 'prove -l' to check dependencies
 * setup /var/www/website.com/launcher.conf (copy from /home/website/spot)
 * setup /var/www/website.com/main.conf (copy from /home/website/spot)
 * run './bin/launcher.pl --command=rsync'
