@@ -8,8 +8,8 @@
 * ssh login as user 'website'
 * git clone repo to user home dir
 * 'cd pagekit' and 'prove -l' to check dependencies
-* setup /var/www/website.com/launcher.conf (copy from /home/website/spot)
-* setup /var/www/website.com/main.conf (copy from /home/website/spot)
+* setup /var/www/website.com/launcher.conf (copy from /home/website/pagekit)
+* setup /var/www/website.com/main.conf (copy from /home/website/pagekit)
 * run './bin/launcher.pl --command=rsync'
 * copy templates from /home/website/spot/tpl to /var/www/website.com/tpl
 * run './bin/launcher.pl --command=init'
@@ -18,4 +18,4 @@
 * update domain A-records to server IP (and wait until its in effect)
 * certbot --nginx (read https://www.itzgeek.com/how-tos/linux/debian/how-to-install-lets-encrypt-ssl-certificate-for-nginx-on-debian-11.html )
 * update /var/www/website.com/main.conf (https in site host)
-* go www.website.com/admin/
+* in browser go website.com/admin/
