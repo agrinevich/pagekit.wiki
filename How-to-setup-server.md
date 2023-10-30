@@ -22,6 +22,8 @@ A) as Debian modules (recommended - easy to remove):
 * libfile-copy-recursive-perl
 * libnumber-bytes-human-perl
 * libarchive-zip-perl
+* libmoo-perl
+* libimager-perl
 * starman
 
 B) as CPAN modules:
